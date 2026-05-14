@@ -1,0 +1,19 @@
+# OMNeT++ Output and Build Files
+results/
+out/
+*.exe
+*.dll
+*.so
+*.o
+*.obj
+Makefile
+Makefile.*
+.oppbuildspec
+.project
+.cproject
+.settings/
+
+# Specific large simulation logs
+*.elog
+*.vec
+*.sca

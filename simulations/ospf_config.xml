@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+    OSPF Configuration for CampusNet.
+    
+    All routers are placed in the backbone area (0.0.0.0).
+    All interfaces (eth0, eth1) are configured as Broadcast networks.
+-->
+<OSPFASConfig xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+
+  <!-- ── Core Router ────────────────────────────────────── -->
+  <Router name="coreRouter" RFC1583Compatible="true">
+    <!-- Backbone links to the 4 departments -->
+    <BroadcastInterface ifName="eth0" areaID="0.0.0.0" interfaceOutputCost="10" routerPriority="1"/>
+    <BroadcastInterface ifName="eth1" areaID="0.0.0.0" interfaceOutputCost="10" routerPriority="1"/>
+    <BroadcastInterface ifName="eth2" areaID="0.0.0.0" interfaceOutputCost="10" routerPriority="1"/>
+    <BroadcastInterface ifName="eth3" areaID="0.0.0.0" interfaceOutputCost="10" routerPriority="1"/>
+    <!-- Links to DNS and App servers -->
+    <BroadcastInterface ifName="eth4" areaID="0.0.0.0" interfaceOutputCost="10" routerPriority="1"/>
+    <BroadcastInterface ifName="eth5" areaID="0.0.0.0" interfaceOutputCost="10" routerPriority="1"/>
+  </Router>
+
+  <!-- ── SE Department Router ───────────────────────────── -->
+  <Router name="seRouter" RFC1583Compatible="true">
+    <BroadcastInterface ifName="eth0" areaID="0.0.0.0" interfaceOutputCost="10" routerPriority="1"/>
+    <BroadcastInterface ifName="eth1" areaID="0.0.0.0" interfaceOutputCost="10" routerPriority="1"/>
+  </Router>
+
+  <!-- ── EE Department Router ───────────────────────────── -->
+  <Router name="eeRouter" RFC1583Compatible="true">
+    <BroadcastInterface ifName="eth0" areaID="0.0.0.0" interfaceOutputCost="10" routerPriority="1"/>
+    <BroadcastInterface ifName="eth1" areaID="0.0.0.0" interfaceOutputCost="10" routerPriority="1"/>
+  </Router>
+
+  <!-- ── BBA Department Router ──────────────────────────── -->
+  <Router name="bbaRouter" RFC1583Compatible="true">
+    <BroadcastInterface ifName="eth0" areaID="0.0.0.0" interfaceOutputCost="10" routerPriority="1"/>
+    <BroadcastInterface ifName="eth1" areaID="0.0.0.0" interfaceOutputCost="10" routerPriority="1"/>
+  </Router>
+
+  <!-- ── Admin Department Router ────────────────────────── -->
+  <Router name="adminRouter" RFC1583Compatible="true">
+    <BroadcastInterface ifName="eth0" areaID="0.0.0.0" interfaceOutputCost="10" routerPriority="1"/>
+    <BroadcastInterface ifName="eth1" areaID="0.0.0.0" interfaceOutputCost="10" routerPriority="1"/>
+  </Router>
+
+</OSPFASConfig>
